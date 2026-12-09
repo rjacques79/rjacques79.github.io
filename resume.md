@@ -8,7 +8,7 @@ permalink: /resume.html
 
 ---
 
-[Download résumé as a PDF](rebecca-jacques-resume.pdf)
+[Download résumé as a PDF](rebecca-jacques-resume-ARC-GIS%20Pro.pdf)
 
 # Rebecca Jacques
 
