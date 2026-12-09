@@ -4,6 +4,10 @@ title: "Vermont Pharmacy Access Analysis"
 permalink: /vermont-pharmacies.html
 ---
 
+[Home](./) · [About](about.html) · [Resume](resume.html) · [NYC COVID](nyc-covid.html) · [Kīlauea](kilauea.html) · [Vermont](vermont-pharmacies.html) · [Wildfires](wildfires.html)
+
+---
+
 # Vermont Pharmacy Access Analysis
 
 ![Map of Vermont showing metropolitan, micropolitan, and rural areas, with legend entries for pharmacy supply-to-demand ratios under flood and no-flood scenarios](images/Vermontpharmacy_access.png)
