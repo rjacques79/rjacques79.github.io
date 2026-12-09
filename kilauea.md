@@ -4,6 +4,10 @@ title: "Mapping the 2018 Kīlauea Eruption"
 permalink: /kilauea.html
 ---
 
+[Home](./) · [About](about.html) · [Resume](resume.html) · [NYC COVID](nyc-covid.html) · [Kīlauea](kilauea.html) · [Vermont](vermont-pharmacies.html) · [Wildfires](wildfires.html)
+
+---
+
 # Mapping the 2018 Kīlauea Eruption
 
 ![Map of the 2018 Kīlauea eruption and lava flow extent in lower Puna, Hawaiʻi](images/Kilauea_2018.png)
