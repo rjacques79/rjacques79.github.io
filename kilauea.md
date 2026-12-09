@@ -10,32 +10,33 @@ permalink: /kilauea.html
 
 # Mapping the 2018 Kīlauea Eruption
 
-![Map of the 2018 Kīlauea eruption and lava flow extent in lower Puna, Hawaiʻi](images/Kilauea_2018.png)
+**Tools:** ArcGIS Pro and ArcGIS Online Map Viewer  
+**Map export:** December 2026
 
-**Tools:** ArcGIS Pro and ArcGIS Online Map Viewer
+![Map of the lower Puna region showing the 2018 Kīlauea eruption, lava flow extent, and the study area outlined in red](images/Kilauea_2018.png)
 
 ## Question
 
-How did the 2018 Kīlauea eruption change the landscape in the mapped part of Hawaiʻi Island?
+How did the 2018 Kīlauea volcanic eruption affect the landscape within the designated area of interest on Hawaiʻi Island?
 
 ## Data
 
-I used Landsat 8 imagery from July 17, August 2, and August 26, 2018, and February 26, 2019. The map also includes a 2018 lava flow extent layer and an outline of the study area.
+The map uses Landsat 8 satellite imagery from July 17, August 2, and August 26, 2018, as well as February 26, 2019. The imagery is displayed using Landsat spectral bands. The map also includes a lava flow extent layer for the 2018 Kīlauea eruption and a red outline identifying the area of interest. The original data publisher and download source for the lava flow extent layer should be confirmed from the layer's metadata.
 
 ## Method
 
-In ArcGIS Pro, I compared satellite images from during and after the eruption. I used selected spectral bands to show the landscape, then added the lava flow extent and the study-area outline to give the comparison geographic context.
+I used ArcGIS Pro to organize and display Landsat 8 satellite imagery from multiple dates to examine changes in the landscape during and after the 2018 eruption. I added the lava flow extent layer and outlined an area of interest to focus the map on the affected region. I also used selected spectral bands to display the satellite imagery and provide geographic context for comparing the landscape over time.
 
-## Design choice
+## A design choice I made and why
 
-I outlined the study area in red so readers could see which part of lower Puna to focus on. I included images from several dates so they could compare conditions over time.
+I used a bold red outline to mark the area of interest so readers can easily identify the geographic area being examined. I also included imagery from multiple dates to support comparisons of landscape conditions during and after the eruption.
 
-## Limitation
+## A limitation of this map
 
-The appearance of the landscape depends on the dates, viewing conditions, and spectral bands used. The map alone does not measure lava volume or show the full impact on buildings or residents.
+Satellite imagery can help reveal changes in the landscape, but the appearance of the imagery depends on the selected spectral bands, image dates, and viewing conditions. The map alone does not quantify the total area or volume of lava, determine the full extent of damage to buildings and infrastructure, or explain the eruption's impacts on residents. Additional data and analysis would be needed to answer those questions.
 
 ## What I would do differently
 
 I would verify the source of the lava flow layer and add a clear source note. I would also use the same display settings for each image so readers could compare the dates more easily.
 
-[Back to Home](./)
+[Back to all projects](./#projects)
