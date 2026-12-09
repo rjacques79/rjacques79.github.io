@@ -4,6 +4,10 @@ title: "COVID-19 Case Rates and Population Density in New York City"
 permalink: /nyc-covid.html
 ---
 
+[Home](./) · [About](about.html) · [Resume](resume.html) · [NYC COVID](nyc-covid.html) · [Kīlauea](kilauea.html) · [Vermont](vermont-pharmacies.html) · [Wildfires](wildfires.html)
+
+---
+
 # COVID-19 Case Rates and Population Density in New York City
 
 ![Map of New York City showing COVID-19 case rates and population density](images/NYC_COVID.png)
