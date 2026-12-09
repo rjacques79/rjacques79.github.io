@@ -4,6 +4,10 @@ title: "U.S. Wildfires"
 permalink: /wildfires.html
 ---
 
+[Home](./) · [About](about.html) · [Resume](resume.html) · [NYC COVID](nyc-covid.html) · [Kīlauea](kilauea.html) · [Vermont](vermont-pharmacies.html) · [Wildfires](wildfires.html)
+
+---
+
 # U.S. Wildfires
 
 ![Map of parts of the western United States showing fire incidents in red and prescribed fires in teal](images/US_Wildfires.png)
