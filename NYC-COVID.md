@@ -10,35 +10,34 @@ permalink: /nyc-covid.html
 
 # COVID-19 Case Rates and Population Density in New York City
 
+**Tools:** ArcGIS Pro and ArcGIS Online Map Viewer
+
 ![Map of New York City showing COVID-19 case rates and population density](images/NYC_COVID.png)
 
-[Open the interactive map](https://www.arcgis.com/apps/mapviewer/index.html?webmap=83da07e9750a461393fb6b33eab79e3c)
-
-**Tools:** ArcGIS Pro and ArcGIS Online Map Viewer  
-**Shared online:** October 2026
+[Open the interactive map](https://www.arcgis.com/apps/mapviewer/index.html?webmap=83da07e9750a461393fb6b33eab79e3c) (live as of October 2026)
 
 ## Question
 
-How did COVID-19 case rates and population density vary across New York City?
+How do COVID-19 case rates and population density vary across different areas of New York City?
 
 ## Data
 
-I mapped COVID-19 case counts, case rates, and population density.
+The map includes COVID-19 case counts, COVID-19 case rates, and population density.
 
 ## Method
 
-I organized the data in ArcGIS Pro, then styled the case-rate and population-density layers separately. I shared the result in ArcGIS Online Map Viewer.
+I used ArcGIS Pro to organize and display geographic data related to COVID-19 cases, case rates, and population density. I applied different color schemes to the rate and density layers to help distinguish the two variables and shared the map through ArcGIS Online Map Viewer for public access.
 
-## Design choice
+## A design choice I made and why
 
-I used shades of blue for case rates and a different color scale for population density so readers could tell the two layers apart.
+I used blue shades to represent COVID-19 case rates and a contrasting color gradient for population density. This helps readers distinguish between the two variables and explore how their geographic patterns differ.
 
-## Limitation
+## A limitation of this map
 
-The map shows where patterns occur, but it cannot tell us whether population density caused higher case rates. Differences in testing, reporting, and the time covered by the data may also affect the patterns.
+The map shows geographic patterns but does not establish that population density causes higher COVID-19 case rates. The patterns may also be affected by differences in testing, reporting, and the time period represented by the data. The map alone cannot explain why rates differ between areas.
 
 ## What I would do differently
 
 I would check that both layers use the same geographic boundaries and clearly label the dates covered by the case data. That would make the comparison easier to interpret.
 
-[Back to Home](./)
+[Back to all projects](./#projects)
