@@ -4,7 +4,7 @@ title: "About"
 permalink: /about.html
 ---
 
-[Home](./) · [About](about.html) · [NYC COVID](nyc-covid.html) · [Kīlauea](kilauea.html) · [Vermont](vermont-pharmacies.html) · [Wildfires](wildfires.html)
+[Home](./) · [About](about.html) · [Resume](resume.html) · [NYC COVID](nyc-covid.html) · [Kīlauea](kilauea.html) · [Vermont](vermont-pharmacies.html) · [Wildfires](wildfires.html)
 
 ---
 
